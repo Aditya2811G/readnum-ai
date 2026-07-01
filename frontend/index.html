@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReadNum AI — Flagship AI Knowledge Workspace</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Victor+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+
+    <!-- LANDING VIEW (Shown if not logged in) -->
+    <div id="landing-view" class="landing-container">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        
+        <header class="landing-header">
+            <div class="logo">
+                <i class="fa-solid fa-brain logo-icon"></i>
+                <span class="logo-text">ReadNum <span class="accent-text">AI</span></span>
+            </div>
+            <button class="btn btn-primary" onclick="openAuthModal(false)">Sign In</button>
+        </header>
+
+        <main class="landing-main">
+            <h1 class="hero-title">Your Production-Grade<br><span class="gradient-text">AI Knowledge Workspace</span></h1>
+            <p class="hero-subtitle">
+                Ingest PDFs, Word files, and notes. Build a secure hybrid search index. Converse with citations, generate smart notes, quizzes, and flippable flashcards.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-large btn-gradient" onclick="openAuthModal(true)">Get Started Free</button>
+                <a href="#features" class="btn btn-large btn-secondary">Learn More</a>
+            </div>
+            
+            <div class="hero-dashboard-preview">
+                <div class="preview-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="preview-title">ReadNum AI Study Workspace Dashboard</span>
+                </div>
+                <div class="preview-content-skeleton">
+                    <div class="sidebar-skeleton"></div>
+                    <div class="main-skeleton">
+                        <div class="card-skeleton"></div>
+                        <div class="card-skeleton large"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- WORKSPACE VIEW (Shown if logged in) -->
+    <div id="app-view" class="app-container" style="display: none;">
+        <!-- SIDEBAR -->
+        <aside class="app-sidebar">
+            <div class="sidebar-brand">
+                <i class="fa-solid fa-brain logo-icon"></i>
+                <span class="logo-text">ReadNum <span class="accent-text">AI</span></span>
+            </div>
+            
+            <div class="user-profile-badge">
+                <div id="user-avatar" class="avatar">U</div>
+                <div class="user-details">
+                    <div id="user-name" class="username">Guest User</div>
+                    <div id="user-email" class="email">user@example.com</div>
+                </div>
+                <button id="btn-logout" class="btn-logout-icon" title="Log Out">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </button>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <span>Workspaces</span>
+                    <button onclick="openCreateWorkspaceModal()" class="btn-add" title="Create Workspace">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+                <ul id="workspaces-list" class="sidebar-list">
+                    <!-- Dynamic workspaces injected here -->
+                </ul>
+            </div>
+
+            <div class="sidebar-footer">
+                <button id="tab-digit-tool" class="btn-sidebar-tool" onclick="switchMainView('digit-tool')">
+                    <i class="fa-solid fa-signature"></i>
+                    <span>Digit AI Recognizer</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="app-main">
+            <!-- HEADER -->
+            <header class="app-header">
+                <h2 id="active-workspace-title">Select a Workspace</h2>
+                <div class="header-actions">
+                    <div id="workspace-tabs" class="tabs-container" style="display: none;">
+                        <button class="tab-btn active" onclick="switchWorkspaceTab('chat')"><i class="fa-solid fa-comments"></i> Chat</button>
+                        <button class="tab-btn" onclick="switchWorkspaceTab('notes')"><i class="fa-solid fa-note-sticky"></i> AI Notes</button>
+                        <button class="tab-btn" onclick="switchWorkspaceTab('flashcards')"><i class="fa-solid fa-rectangle-list"></i> Flashcards</button>
+                        <button class="tab-btn" onclick="switchWorkspaceTab('quiz')"><i class="fa-solid fa-circle-question"></i> Quiz</button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- WORKSPACE CONTEXT VIEW -->
+            <div id="workspace-view" class="workspace-layout" style="display: none;">
+                
+                <!-- TAB: CHAT -->
+                <div id="tab-content-chat" class="tab-pane active">
+                    <div class="chat-layout">
+                        <!-- Left Panel: Documents & Ingestion -->
+                        <div class="doc-panel">
+                            <div class="glass-card upload-card">
+                                <h3>Ingest Documents</h3>
+                                <div id="drop-zone" class="drop-zone">
+                                    <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                                    <p>Drag & drop file or <span>browse</span></p>
+                                    <span class="file-limits">PDF, DOCX, TXT (Max 10MB)</span>
+                                    <input type="file" id="fileInput" accept=".pdf,.docx,.txt,.md" style="display: none;">
+                                </div>
+                                <div id="upload-progress-container" class="upload-progress-bar" style="display: none;">
+                                    <div class="progress-info">
+                                        <span id="upload-filename">document.pdf</span>
+                                        <span id="upload-percentage">0%</span>
+                                    </div>
+                                    <div class="progress-track">
+                                        <div id="upload-progress-fill" class="progress-fill"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="glass-card docs-list-card">
+                                <h3>Workspace Documents</h3>
+                                <ul id="documents-list" class="doc-list">
+                                    <li class="empty-list">No documents uploaded yet</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Right Panel: Conversation -->
+                        <div class="chat-panel">
+                            <div class="chat-sessions-header">
+                                <button id="btn-new-chat" class="btn btn-secondary btn-sm">
+                                    <i class="fa-solid fa-pen-to-square"></i> New Chat Session
+                                </button>
+                                <select id="chat-sessions-select" class="session-dropdown">
+                                    <option value="">-- Active Chat Sessions --</option>
+                                </select>
+                            </div>
+                            
+                            <div id="chat-messages-container" class="chat-messages">
+                                <div class="ai-message system-greeting">
+                                    <div class="msg-avatar"><i class="fa-solid fa-robot"></i></div>
+                                    <div class="msg-bubble">
+                                        Hello! I'm your ReadNum AI Assistant. I can answer questions, summarize your uploaded papers, or find specific details using hybrid semantic search. Upload some documents to get started!
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div id="stream-citations" class="citations-dock" style="display: none;">
+                                <!-- Retrieved source snippets shown here during streaming -->
+                            </div>
+                            
+                            <div class="chat-input-area">
+                                <form id="chat-form">
+                                    <input type="text" id="chat-input" placeholder="Ask a question about your documents..." autocomplete="off">
+                                    <button type="submit" id="btn-chat-send" class="btn-send">
+                                        <i class="fa-solid fa-paper-plane"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: AI NOTES -->
+                <div id="tab-content-notes" class="tab-pane">
+                    <div class="glass-card notes-container">
+                        <div class="notes-header">
+                            <h3>Workspace Knowledge Guide</h3>
+                            <button id="btn-generate-notes" class="btn btn-primary">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Generate/Rebuild Notes
+                            </button>
+                        </div>
+                        <div id="notes-content" class="notes-body markdown-rendered">
+                            <div class="notes-placeholder">
+                                <i class="fa-solid fa-note-sticky placeholder-icon"></i>
+                                <p>Generate a comprehensive, structured study guide and summary aggregating all documents in this workspace.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: FLASHCARDS -->
+                <div id="tab-content-flashcards" class="tab-pane">
+                    <div class="flashcards-layout">
+                        <div class="flashcards-control">
+                            <button id="btn-generate-flashcards" class="btn btn-primary">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Generate Flashcards
+                            </button>
+                            <span id="flashcard-counter" class="card-counter">0 / 0</span>
+                        </div>
+                        
+                        <div class="flashcard-deck">
+                            <button id="btn-prev-card" class="deck-nav"><i class="fa-solid fa-chevron-left"></i></button>
+                            
+                            <div id="flashcard-container" class="flashcard-wrapper">
+                                <div id="active-flashcard" class="flashcard">
+                                    <div class="flashcard-front">
+                                        <p id="flashcard-front-text">Generate some flashcards first to start testing your knowledge.</p>
+                                    </div>
+                                    <div class="flashcard-back">
+                                        <p id="flashcard-back-text">The answer will appear on the back.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button id="btn-next-card" class="deck-nav"><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                        <p class="deck-instruction">Click the card to flip it</p>
+                    </div>
+                </div>
+
+                <!-- TAB: QUIZ -->
+                <div id="tab-content-quiz" class="tab-pane">
+                    <div class="glass-card quiz-container">
+                        <div class="quiz-header">
+                            <h3>Self-Assessment Quiz</h3>
+                            <button id="btn-generate-quiz" class="btn btn-primary">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Generate Quiz
+                            </button>
+                        </div>
+                        
+                        <div id="quiz-body" class="quiz-body">
+                            <div class="quiz-placeholder">
+                                <i class="fa-solid fa-circle-question placeholder-icon"></i>
+                                <p>Generate a dynamically constructed multiple-choice quiz derived directly from your workspace materials.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            <!-- UTILITY VIEW: DIGIT TOOL -->
+            <div id="digit-tool-view" class="digit-layout" style="display: none;">
+                <div class="glass-card digit-card">
+                    <h2>Handwritten Digit Recognizer</h2>
+                    <p class="tool-desc">Upload a handwritten digit image, and our secure backend Gemini API will identify it.</p>
+                    
+                    <div class="digit-split">
+                        <div class="drop-zone" id="digit-drop-zone">
+                            <button class="btn btn-secondary">Select Digit Image</button>
+                            <p>or drag & drop image here</p>
+                            <input type="file" id="digitFileInput" accept="image/png, image/jpeg, image/jpg" style="display: none;">
+                        </div>
+                        
+                        <div class="digit-result-area">
+                            <img id="digit-preview" class="digit-preview-img" alt="Uploaded Digit" style="display: none;">
+                            <div class="digit-spinner" id="digit-spinner" style="display: none;"></div>
+                            <div id="digit-placeholder" class="digit-placeholder-text">No image selected</div>
+                            
+                            <div class="digit-result-label" id="digit-result-label" style="display: none;">Identified Digit</div>
+                            <div class="digit-result-value" id="digit-result-value" style="display: none;">?</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EMPTY WORKSPACE VIEW -->
+            <div id="empty-workspace-view" class="empty-workspace-landing">
+                <i class="fa-solid fa-folder-open empty-icon"></i>
+                <h3>Welcome to ReadNum AI</h3>
+                <p>Select an existing workspace from the sidebar or create a new one to begin uploading documents.</p>
+                <button onclick="openCreateWorkspaceModal()" class="btn btn-primary">Create Workspace</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- AUTH MODAL -->
+    <div class="modal-overlay" id="auth-modal-overlay">
+        <div class="modal-card">
+            <span class="close-modal" onclick="closeAuthModal()">&times;</span>
+            <h2 id="auth-modal-title">Welcome Back</h2>
+            <p id="auth-modal-subtitle" class="modal-subtitle">Sign in to sync your study workspaces</p>
+            
+            <button class="btn btn-google" id="btn-google-login">
+                <svg width="18" height="18" viewBox="0 0 18 18" style="margin-right: 10px;"><path d="M17.64 9.2c0-.637-.057-1.252-.164-1.841H9v3.481h4.844a4.14 4.14 0 0 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#4285F4"/><path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.715H.957v2.332A8.997 8.997 0 0 0 9 18z" fill="#34A853"/><path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332z" fill="#FBBC05"/><path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 7.29C4.672 5.159 6.656 3.58 9 3.58z" fill="#EA4335"/></svg>
+                Continue with Google
+            </button>
+
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <form id="auth-form" class="auth-form">
+                <div class="input-group" id="group-signup-name" style="display: none;">
+                    <label>Full Name</label>
+                    <input type="text" id="auth-name" placeholder="John Doe">
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="auth-email" required placeholder="name@example.com">
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="auth-password" required placeholder="••••••••">
+                </div>
+                <div class="input-group" id="group-signup-confirm" style="display: none;">
+                    <label>Confirm Password</label>
+                    <input type="password" id="auth-confirm" placeholder="••••••••">
+                </div>
+                
+                <button type="submit" id="btn-auth-submit" class="btn btn-primary btn-block">Sign In</button>
+                <div id="auth-error-msg" class="error-msg" style="display: none;">Error message here</div>
+            </form>
+
+            <div class="auth-toggle">
+                <span id="auth-toggle-label">Don't have an account?</span>
+                <span id="auth-toggle-link" onclick="toggleAuthMode()">Sign Up</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CREATE WORKSPACE MODAL -->
+    <div id="workspace-modal" class="modal-overlay">
+        <div class="modal-card small">
+            <span class="close-modal" onclick="closeCreateWorkspaceModal()">&times;</span>
+            <h2>Create Workspace</h2>
+            <form id="create-workspace-form">
+                <div class="input-group">
+                    <label>Workspace Name</label>
+                    <input type="text" id="new-workspace-name" required placeholder="e.g., Final Exams, AI Research">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Create</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Firebase SDK Imports -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+        import { 
+            getAuth, 
+            GoogleAuthProvider, 
+            signInWithPopup, 
+            createUserWithEmailAndPassword, 
+            signInWithEmailAndPassword, 
+            onAuthStateChanged, 
+            signOut,
+            updateProfile
+        } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+        
+        // Expose Firebase objects globally for our app script
+        window.firebaseAppImports = {
+            initializeApp, getAuth, GoogleAuthProvider, signInWithPopup, 
+            createUserWithEmailAndPassword, signInWithEmailAndPassword, 
+            onAuthStateChanged, signOut, updateProfile
+        };
+    </script>
+    <script src="app.js" type="module"></script>
+</body>
+</html>
