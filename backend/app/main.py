@@ -9,9 +9,7 @@ from app.api import auth, documents, chat, workspace
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
-    handlers=[
-        logging.StreamHandler()
-    ]
+    handlers=[logging.StreamHandler()],
 )
 logger = logging.getLogger("readnum")
 
@@ -28,7 +26,7 @@ app = FastAPI(
     description="Backend services for ReadNum AI Knowledge Workspace",
     version="1.0.0",
     docs_url="/docs",
-    redoc_url="/redoc"
+    redoc_url="/redoc",
 )
 
 # Configure CORS
@@ -41,19 +39,30 @@ app.add_middleware(
 )
 
 # Register Routers
-app.include_router(auth.router, prefix=settings.API_V1_STR + "/auth", tags=["Authentication"])
-app.include_router(documents.router, prefix=settings.API_V1_STR + "/documents", tags=["Documents"])
-app.include_router(chat.router, prefix=settings.API_V1_STR + "/chat", tags=["Conversational Chat"])
-app.include_router(workspace.router, prefix=settings.API_V1_STR + "/workspace", tags=["Workspace Studies"])
-app.include_router(workspace.router, prefix=settings.API_V1_STR + "/workspaces", tags=["Workspace Studies Plural"])
+app.include_router(
+    auth.router, prefix=settings.API_V1_STR + "/auth", tags=["Authentication"]
+)
+app.include_router(
+    documents.router, prefix=settings.API_V1_STR + "/documents", tags=["Documents"]
+)
+app.include_router(
+    chat.router, prefix=settings.API_V1_STR + "/chat", tags=["Conversational Chat"]
+)
+app.include_router(
+    workspace.router,
+    prefix=settings.API_V1_STR + "/workspace",
+    tags=["Workspace Studies"],
+)
+app.include_router(
+    workspace.router,
+    prefix=settings.API_V1_STR + "/workspaces",
+    tags=["Workspace Studies Plural"],
+)
+
 
 @app.get("/health", status_code=200, tags=["Health"])
 def health_check():
     """
     Public health check endpoint to verify backend operational readiness.
     """
-    return {
-        "status": "healthy",
-        "project": settings.PROJECT_NAME,
-        "version": "1.0.0"
-    }
+    return {"status": "healthy", "project": settings.PROJECT_NAME, "version": "1.0.0"}
