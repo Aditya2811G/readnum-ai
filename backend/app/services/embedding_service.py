@@ -39,7 +39,7 @@ class EmbeddingService:
         self, texts: List[str], is_query: bool = False
     ) -> List[List[float]]:
         """
-        Generate dense vector embeddings using Google's text-embedding-004.
+        Generate dense vector embeddings using the configured Gemini model.
         Applies task_type='retrieval_query' for query vectors and
         task_type='retrieval_document' for document vectors (asymmetric search).
         """
@@ -48,7 +48,9 @@ class EmbeddingService:
 
             # API expects content list (singular in SDK)
             response = genai.embed_content(
-                model="models/text-embedding-004", content=texts, task_type=task_type
+                model=settings.GEMINI_EMBEDDING_MODEL,
+                content=texts,
+                task_type=task_type,
             )
 
             # response["embedding"] contains list of embedding vectors
@@ -71,7 +73,11 @@ class EmbeddingService:
             return
 
         collection_name = self._get_collection_name(workspace_id)
-        collection = self.chroma_client.get_or_create_collection(name=collection_name)
+        # Chroma's default search_ef (10) skips many true nearest neighbours and
+        # makes results vary between index builds. 200 is close to exact search.
+        collection = self.chroma_client.get_or_create_collection(
+            name=collection_name, metadata={"hnsw:search_ef": 200}
+        )
 
         texts = [chunk["text"] for chunk in chunks]
         embeddings = self.get_text_embeddings(texts, is_query=False)

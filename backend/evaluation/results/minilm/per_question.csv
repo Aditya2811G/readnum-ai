@@ -1,0 +1,241 @@
+system,id,style,question,rank,top_result
+BM25 only,q01,paraphrase,What hardware does the highest login assurance level demand?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p24
+BM25 only,q02,paraphrase,Does signing in to an online service mean they know who I am in real life?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p4
+BM25 only,q03,paraphrase,"If the volumes get updated at different times, which versions should I combine?",miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q04,keyword,Is identity proofing required at IAL1?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p21
+BM25 only,q05,paraphrase,Should a website ask for the user details it needs before or after the login happens?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p7
+BM25 only,q06,paraphrase,What happens if someone lets their login credential run out without asking for a new one?,4,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p27
+BM25 only,q07,keyword,When does an applicant become a subscriber of a CSP?,2,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p37
+BM25 only,q08,paraphrase,"With public-key login, does the user have to give the server their secret like they do with a password?",miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+BM25 only,q09,paraphrase,Why is one shared sign-in better than every agency running its own accounts?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p26
+BM25 only,q10,keyword,Which AAL values are allowed with IAL2 in Table 6-2?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p28
+BM25 only,q11,paraphrase,Can a service show private user information after only a password login?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p39
+BM25 only,q12,keyword,What is an assertion reference?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p30
+BM25 only,q13,paraphrase,What do you call the home address a foreign visitor gives while being verified?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p35
+BM25 only,q14,keyword,What is a nonce?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p30
+BM25 only,q15,keyword,What does FNMR stand for?,2,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p26
+BM25 only,q16,paraphrase,Can a person verified at the strictest level use the same provider for less sensitive services?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p25
+BM25 only,q17,paraphrase,What is the single goal of checking someone's identity at sign-up?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p47
+BM25 only,q18,keyword,"What record must the CSP maintain of identity proofing steps, including audit logs?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p9
+BM25 only,q19,keyword,How many pieces of STRONG or FAIR evidence must be collected at IAL2?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p15
+BM25 only,q20,keyword,Can KBV be used for in-person identity verification?,2,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p22
+BM25 only,q21,paraphrase,"At the strictest identity level, can I do the checks from home over the internet?",miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p8
+BM25 only,q22,keyword,For how many days is an enrollment code given directly to the subscriber valid?,2,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p32
+BM25 only,q23,paraphrase,How long must the confirmation code sent to a new user be?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p33
+BM25 only,q24,keyword,Which SP 800-53 baseline of security controls applies at IAL3?,2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p9
+BM25 only,q25,paraphrase,"If I already have a verified login, must I repeat the whole ID check to get another one?",miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q26,keyword,What are the two general categories of threats to the enrollment process?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p24
+BM25 only,q27,paraphrase,"If someone fails the ID check, should we tell them exactly why?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p27
+BM25 only,q28,paraphrase,Why might people not want to carry their ID papers to a supermarket?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p27
+BM25 only,q29,paraphrase,What should people be told before they answer quiz questions about their personal history?,2,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p21
+BM25 only,q30,paraphrase,"If sign-up stops halfway because papers are missing, what should the user be told about their data?",4,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p30
+BM25 only,q31,paraphrase,Should a login app keep going if it notices a virus on the phone?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+BM25 only,q32,paraphrase,Does unlocking my phone with a fingerprint count as one of the two login factors?,4,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+BM25 only,q33,keyword,What FIPS 140 level must verifiers operated by government agencies at AAL2 meet?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p11
+BM25 only,q34,paraphrase,Can a site ask for my first pet's name when I set up a password?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p16
+BM25 only,q35,paraphrase,Which weak passwords should be blocked when a user picks one?,5,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+BM25 only,q36,keyword,How should look-up secrets with fewer than 112 bits of entropy be stored?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p18
+BM25 only,q37,paraphrase,Am I supposed to be able to copy my one-time code generator onto a second phone?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p33
+BM25 only,q38,keyword,What is the minimum length of the challenge nonce for a cryptographic device?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p25
+BM25 only,q39,keyword,How many consecutive failed authentication attempts are allowed on a single account?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p26
+BM25 only,q40,paraphrase,"After someone finally logs in correctly, what happens to their earlier wrong tries?",miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+BM25 only,q41,keyword,What must a CSP offer subscribers when it uses a RESTRICTED authenticator?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p31
+BM25 only,q42,keyword,Should session cookies be tagged HttpOnly?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+BM25 only,q43,paraphrase,What is the weakest link in most login systems?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p30
+BM25 only,q44,paraphrase,"To be user friendly, how many tries at minimum should people get to type in a code?",miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q45,paraphrase,Why don't rules like 'must include a capital letter and a number' make passwords stronger?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+BM25 only,q46,keyword,Which FAL is required when an RP uses a front-channel presentation mechanism?,3,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q47,keyword,Can an IdP use the same shared key for MAC protected assertions to each RP?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q48,paraphrase,How do we stop one website from pretending to be the login provider to another website?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p40
+BM25 only,q49,paraphrase,"When two organisations connect their logins, can they reuse a secret key they share with someone else?",miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p32
+BM25 only,q50,paraphrase,Can a login provider force users to agree to extra uses of their data before it lets them in?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+BM25 only,q51,keyword,What is a holder-of-key assertion?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q52,paraphrase,How can different websites be prevented from working out that two accounts are the same person?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q53,keyword,What does audience restriction check when an RP validates an assertion?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q54,paraphrase,What goes wrong if one login token is made to work on many sites?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p46
+BM25 only,q55,paraphrase,What can a company learn about me if I use its account to sign in everywhere?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p30
+BM25 only,q56,paraphrase,Will I be asked for permission if a site is already on my login provider's pre-approved list?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q57,paraphrase,How can a site check that someone is old enough without seeing their birthday?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p27
+BM25 only,q58,paraphrase,Can a middleman service that hides identities still work out who the user is?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p4
+BM25 only,q59,keyword,What does a Kerberos ticket contain?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+BM25 only,q60,keyword,Which OAuth scope governs the issuance of refresh tokens?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q01,paraphrase,What hardware does the highest login assurance level demand?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p9
+Dense only,q02,paraphrase,Does signing in to an online service mean they know who I am in real life?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
+Dense only,q03,paraphrase,"If the volumes get updated at different times, which versions should I combine?",1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p10
+Dense only,q04,keyword,Is identity proofing required at IAL1?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p13
+Dense only,q05,paraphrase,Should a website ask for the user details it needs before or after the login happens?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+Dense only,q06,paraphrase,What happens if someone lets their login credential run out without asking for a new one?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p14
+Dense only,q07,keyword,When does an applicant become a subscriber of a CSP?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p15
+Dense only,q08,paraphrase,"With public-key login, does the user have to give the server their secret like they do with a password?",1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p15
+Dense only,q09,paraphrase,Why is one shared sign-in better than every agency running its own accounts?,3,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p28
+Dense only,q10,keyword,Which AAL values are allowed with IAL2 in Table 6-2?,4,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p25
+Dense only,q11,paraphrase,Can a service show private user information after only a password login?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q12,keyword,What is an assertion reference?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q13,paraphrase,What do you call the home address a foreign visitor gives while being verified?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p35
+Dense only,q14,keyword,What is a nonce?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p40
+Dense only,q15,keyword,What does FNMR stand for?,2,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p38
+Dense only,q16,paraphrase,Can a person verified at the strictest level use the same provider for less sensitive services?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p25
+Dense only,q17,paraphrase,What is the single goal of checking someone's identity at sign-up?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
+Dense only,q18,keyword,"What record must the CSP maintain of identity proofing steps, including audit logs?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p9
+Dense only,q19,keyword,How many pieces of STRONG or FAIR evidence must be collected at IAL2?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p15
+Dense only,q20,keyword,Can KBV be used for in-person identity verification?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p11
+Dense only,q21,paraphrase,"At the strictest identity level, can I do the checks from home over the internet?",miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p21
+Dense only,q22,keyword,For how many days is an enrollment code given directly to the subscriber valid?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p12
+Dense only,q23,paraphrase,How long must the confirmation code sent to a new user be?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p12
+Dense only,q24,keyword,Which SP 800-53 baseline of security controls applies at IAL3?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p5
+Dense only,q25,paraphrase,"If I already have a verified login, must I repeat the whole ID check to get another one?",miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p33
+Dense only,q26,keyword,What are the two general categories of threats to the enrollment process?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p24
+Dense only,q27,paraphrase,"If someone fails the ID check, should we tell them exactly why?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p27
+Dense only,q28,paraphrase,Why might people not want to carry their ID papers to a supermarket?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q29,paraphrase,What should people be told before they answer quiz questions about their personal history?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+Dense only,q30,paraphrase,"If sign-up stops halfway because papers are missing, what should the user be told about their data?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+Dense only,q31,paraphrase,Should a login app keep going if it notices a virus on the phone?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p37
+Dense only,q32,paraphrase,Does unlocking my phone with a fingerprint count as one of the two login factors?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p16
+Dense only,q33,keyword,What FIPS 140 level must verifiers operated by government agencies at AAL2 meet?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p8
+Dense only,q34,paraphrase,Can a site ask for my first pet's name when I set up a password?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p16
+Dense only,q35,paraphrase,Which weak passwords should be blocked when a user picks one?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Dense only,q36,keyword,How should look-up secrets with fewer than 112 bits of entropy be stored?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p18
+Dense only,q37,paraphrase,Am I supposed to be able to copy my one-time code generator onto a second phone?,4,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p33
+Dense only,q38,keyword,What is the minimum length of the challenge nonce for a cryptographic device?,3,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p40
+Dense only,q39,keyword,How many consecutive failed authentication attempts are allowed on a single account?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p26
+Dense only,q40,paraphrase,"After someone finally logs in correctly, what happens to their earlier wrong tries?",miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p35
+Dense only,q41,keyword,What must a CSP offer subscribers when it uses a RESTRICTED authenticator?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p30
+Dense only,q42,keyword,Should session cookies be tagged HttpOnly?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Dense only,q43,paraphrase,What is the weakest link in most login systems?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p43
+Dense only,q44,paraphrase,"To be user friendly, how many tries at minimum should people get to type in a code?",1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p48
+Dense only,q45,paraphrase,Why don't rules like 'must include a capital letter and a number' make passwords stronger?,2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p58
+Dense only,q46,keyword,Which FAL is required when an RP uses a front-channel presentation mechanism?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q47,keyword,Can an IdP use the same shared key for MAC protected assertions to each RP?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q48,paraphrase,How do we stop one website from pretending to be the login provider to another website?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q49,paraphrase,"When two organisations connect their logins, can they reuse a secret key they share with someone else?",miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p15
+Dense only,q50,paraphrase,Can a login provider force users to agree to extra uses of their data before it lets them in?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p45
+Dense only,q51,keyword,What is a holder-of-key assertion?,2,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q52,paraphrase,How can different websites be prevented from working out that two accounts are the same person?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q53,keyword,What does audience restriction check when an RP validates an assertion?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q54,paraphrase,What goes wrong if one login token is made to work on many sites?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Dense only,q55,paraphrase,What can a company learn about me if I use its account to sign in everywhere?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
+Dense only,q56,paraphrase,Will I be asked for permission if a site is already on my login provider's pre-approved list?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q57,paraphrase,How can a site check that someone is old enough without seeing their birthday?,2,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p7
+Dense only,q58,paraphrase,Can a middleman service that hides identities still work out who the user is?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
+Dense only,q59,keyword,What does a Kerberos ticket contain?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q60,keyword,Which OAuth scope governs the issuance of refresh tokens?,2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Hybrid (RRF),q01,paraphrase,What hardware does the highest login assurance level demand?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p9
+Hybrid (RRF),q02,paraphrase,Does signing in to an online service mean they know who I am in real life?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
+Hybrid (RRF),q03,paraphrase,"If the volumes get updated at different times, which versions should I combine?",2,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q04,keyword,Is identity proofing required at IAL1?,2,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p26
+Hybrid (RRF),q05,paraphrase,Should a website ask for the user details it needs before or after the login happens?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+Hybrid (RRF),q06,paraphrase,What happens if someone lets their login credential run out without asking for a new one?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p14
+Hybrid (RRF),q07,keyword,When does an applicant become a subscriber of a CSP?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p14
+Hybrid (RRF),q08,paraphrase,"With public-key login, does the user have to give the server their secret like they do with a password?",2,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q09,paraphrase,Why is one shared sign-in better than every agency running its own accounts?,2,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p28
+Hybrid (RRF),q10,keyword,Which AAL values are allowed with IAL2 in Table 6-2?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p28
+Hybrid (RRF),q11,paraphrase,Can a service show private user information after only a password login?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q12,keyword,What is an assertion reference?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q13,paraphrase,What do you call the home address a foreign visitor gives while being verified?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p35
+Hybrid (RRF),q14,keyword,What is a nonce?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p40
+Hybrid (RRF),q15,keyword,What does FNMR stand for?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p48
+Hybrid (RRF),q16,paraphrase,Can a person verified at the strictest level use the same provider for less sensitive services?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p6
+Hybrid (RRF),q17,paraphrase,What is the single goal of checking someone's identity at sign-up?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
+Hybrid (RRF),q18,keyword,"What record must the CSP maintain of identity proofing steps, including audit logs?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p9
+Hybrid (RRF),q19,keyword,How many pieces of STRONG or FAIR evidence must be collected at IAL2?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p15
+Hybrid (RRF),q20,keyword,Can KBV be used for in-person identity verification?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p11
+Hybrid (RRF),q21,paraphrase,"At the strictest identity level, can I do the checks from home over the internet?",miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p21
+Hybrid (RRF),q22,keyword,For how many days is an enrollment code given directly to the subscriber valid?,2,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p32
+Hybrid (RRF),q23,paraphrase,How long must the confirmation code sent to a new user be?,2,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p12
+Hybrid (RRF),q24,keyword,Which SP 800-53 baseline of security controls applies at IAL3?,4,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p5
+Hybrid (RRF),q25,paraphrase,"If I already have a verified login, must I repeat the whole ID check to get another one?",miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p33
+Hybrid (RRF),q26,keyword,What are the two general categories of threats to the enrollment process?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p24
+Hybrid (RRF),q27,paraphrase,"If someone fails the ID check, should we tell them exactly why?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p27
+Hybrid (RRF),q28,paraphrase,Why might people not want to carry their ID papers to a supermarket?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p27
+Hybrid (RRF),q29,paraphrase,What should people be told before they answer quiz questions about their personal history?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+Hybrid (RRF),q30,paraphrase,"If sign-up stops halfway because papers are missing, what should the user be told about their data?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+Hybrid (RRF),q31,paraphrase,Should a login app keep going if it notices a virus on the phone?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid (RRF),q32,paraphrase,Does unlocking my phone with a fingerprint count as one of the two login factors?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p16
+Hybrid (RRF),q33,keyword,What FIPS 140 level must verifiers operated by government agencies at AAL2 meet?,3,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p10
+Hybrid (RRF),q34,paraphrase,Can a site ask for my first pet's name when I set up a password?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p16
+Hybrid (RRF),q35,paraphrase,Which weak passwords should be blocked when a user picks one?,4,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid (RRF),q36,keyword,How should look-up secrets with fewer than 112 bits of entropy be stored?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p18
+Hybrid (RRF),q37,paraphrase,Am I supposed to be able to copy my one-time code generator onto a second phone?,4,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p33
+Hybrid (RRF),q38,keyword,What is the minimum length of the challenge nonce for a cryptographic device?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p25
+Hybrid (RRF),q39,keyword,How many consecutive failed authentication attempts are allowed on a single account?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p26
+Hybrid (RRF),q40,paraphrase,"After someone finally logs in correctly, what happens to their earlier wrong tries?",miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p46
+Hybrid (RRF),q41,keyword,What must a CSP offer subscribers when it uses a RESTRICTED authenticator?,3,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p30
+Hybrid (RRF),q42,keyword,Should session cookies be tagged HttpOnly?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Hybrid (RRF),q43,paraphrase,What is the weakest link in most login systems?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid (RRF),q44,paraphrase,"To be user friendly, how many tries at minimum should people get to type in a code?",2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid (RRF),q45,paraphrase,Why don't rules like 'must include a capital letter and a number' make passwords stronger?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid (RRF),q46,keyword,Which FAL is required when an RP uses a front-channel presentation mechanism?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q47,keyword,Can an IdP use the same shared key for MAC protected assertions to each RP?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q48,paraphrase,How do we stop one website from pretending to be the login provider to another website?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p36
+Hybrid (RRF),q49,paraphrase,"When two organisations connect their logins, can they reuse a secret key they share with someone else?",miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p15
+Hybrid (RRF),q50,paraphrase,Can a login provider force users to agree to extra uses of their data before it lets them in?,2,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q51,keyword,What is a holder-of-key assertion?,2,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q52,paraphrase,How can different websites be prevented from working out that two accounts are the same person?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q53,keyword,What does audience restriction check when an RP validates an assertion?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q54,paraphrase,What goes wrong if one login token is made to work on many sites?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Hybrid (RRF),q55,paraphrase,What can a company learn about me if I use its account to sign in everywhere?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
+Hybrid (RRF),q56,paraphrase,Will I be asked for permission if a site is already on my login provider's pre-approved list?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q57,paraphrase,How can a site check that someone is old enough without seeing their birthday?,3,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p7
+Hybrid (RRF),q58,paraphrase,Can a middleman service that hides identities still work out who the user is?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
+Hybrid (RRF),q59,keyword,What does a Kerberos ticket contain?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid (RRF),q60,keyword,Which OAuth scope governs the issuance of refresh tokens?,2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Hybrid + reranker,q01,paraphrase,What hardware does the highest login assurance level demand?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
+Hybrid + reranker,q02,paraphrase,Does signing in to an online service mean they know who I am in real life?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p4
+Hybrid + reranker,q03,paraphrase,"If the volumes get updated at different times, which versions should I combine?",2,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p10
+Hybrid + reranker,q04,keyword,Is identity proofing required at IAL1?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p13
+Hybrid + reranker,q05,paraphrase,Should a website ask for the user details it needs before or after the login happens?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid + reranker,q06,paraphrase,What happens if someone lets their login credential run out without asking for a new one?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p14
+Hybrid + reranker,q07,keyword,When does an applicant become a subscriber of a CSP?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p15
+Hybrid + reranker,q08,paraphrase,"With public-key login, does the user have to give the server their secret like they do with a password?",2,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q09,paraphrase,Why is one shared sign-in better than every agency running its own accounts?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p17
+Hybrid + reranker,q10,keyword,Which AAL values are allowed with IAL2 in Table 6-2?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p28
+Hybrid + reranker,q11,paraphrase,Can a service show private user information after only a password login?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid + reranker,q12,keyword,What is an assertion reference?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q13,paraphrase,What do you call the home address a foreign visitor gives while being verified?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p35
+Hybrid + reranker,q14,keyword,What is a nonce?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p40
+Hybrid + reranker,q15,keyword,What does FNMR stand for?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p48
+Hybrid + reranker,q16,paraphrase,Can a person verified at the strictest level use the same provider for less sensitive services?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p11
+Hybrid + reranker,q17,paraphrase,What is the single goal of checking someone's identity at sign-up?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p20
+Hybrid + reranker,q18,keyword,"What record must the CSP maintain of identity proofing steps, including audit logs?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p9
+Hybrid + reranker,q19,keyword,How many pieces of STRONG or FAIR evidence must be collected at IAL2?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p15
+Hybrid + reranker,q20,keyword,Can KBV be used for in-person identity verification?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p11
+Hybrid + reranker,q21,paraphrase,"At the strictest identity level, can I do the checks from home over the internet?",miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p30
+Hybrid + reranker,q22,keyword,For how many days is an enrollment code given directly to the subscriber valid?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p14
+Hybrid + reranker,q23,paraphrase,How long must the confirmation code sent to a new user be?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p34
+Hybrid + reranker,q24,keyword,Which SP 800-53 baseline of security controls applies at IAL3?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p16
+Hybrid + reranker,q25,paraphrase,"If I already have a verified login, must I repeat the whole ID check to get another one?",4,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p33
+Hybrid + reranker,q26,keyword,What are the two general categories of threats to the enrollment process?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p24
+Hybrid + reranker,q27,paraphrase,"If someone fails the ID check, should we tell them exactly why?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p27
+Hybrid + reranker,q28,paraphrase,Why might people not want to carry their ID papers to a supermarket?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q29,paraphrase,What should people be told before they answer quiz questions about their personal history?,1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+Hybrid + reranker,q30,paraphrase,"If sign-up stops halfway because papers are missing, what should the user be told about their data?",1,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p32
+Hybrid + reranker,q31,paraphrase,Should a login app keep going if it notices a virus on the phone?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Hybrid + reranker,q32,paraphrase,Does unlocking my phone with a fingerprint count as one of the two login factors?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p12
+Hybrid + reranker,q33,keyword,What FIPS 140 level must verifiers operated by government agencies at AAL2 meet?,3,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p9
+Hybrid + reranker,q34,paraphrase,Can a site ask for my first pet's name when I set up a password?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p16
+Hybrid + reranker,q35,paraphrase,Which weak passwords should be blocked when a user picks one?,3,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p16
+Hybrid + reranker,q36,keyword,How should look-up secrets with fewer than 112 bits of entropy be stored?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p18
+Hybrid + reranker,q37,paraphrase,Am I supposed to be able to copy my one-time code generator onto a second phone?,2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p20
+Hybrid + reranker,q38,keyword,What is the minimum length of the challenge nonce for a cryptographic device?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p24
+Hybrid + reranker,q39,keyword,How many consecutive failed authentication attempts are allowed on a single account?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p26
+Hybrid + reranker,q40,paraphrase,"After someone finally logs in correctly, what happens to their earlier wrong tries?",miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid + reranker,q41,keyword,What must a CSP offer subscribers when it uses a RESTRICTED authenticator?,2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p35
+Hybrid + reranker,q42,keyword,Should session cookies be tagged HttpOnly?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Hybrid + reranker,q43,paraphrase,What is the weakest link in most login systems?,2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid + reranker,q44,paraphrase,"To be user friendly, how many tries at minimum should people get to type in a code?",1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p48
+Hybrid + reranker,q45,paraphrase,Why don't rules like 'must include a capital letter and a number' make passwords stronger?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid + reranker,q46,keyword,Which FAL is required when an RP uses a front-channel presentation mechanism?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q47,keyword,Can an IdP use the same shared key for MAC protected assertions to each RP?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q48,paraphrase,How do we stop one website from pretending to be the login provider to another website?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q49,paraphrase,"When two organisations connect their logins, can they reuse a secret key they share with someone else?",4,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p15
+Hybrid + reranker,q50,paraphrase,Can a login provider force users to agree to extra uses of their data before it lets them in?,3,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p31
+Hybrid + reranker,q51,keyword,What is a holder-of-key assertion?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q52,paraphrase,How can different websites be prevented from working out that two accounts are the same person?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q53,keyword,What does audience restriction check when an RP validates an assertion?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q54,paraphrase,What goes wrong if one login token is made to work on many sites?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p59
+Hybrid + reranker,q55,paraphrase,What can a company learn about me if I use its account to sign in everywhere?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q56,paraphrase,Will I be asked for permission if a site is already on my login provider's pre-approved list?,miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q57,paraphrase,How can a site check that someone is old enough without seeing their birthday?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p32
+Hybrid + reranker,q58,paraphrase,Can a middleman service that hides identities still work out who the user is?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p4
+Hybrid + reranker,q59,keyword,What does a Kerberos ticket contain?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Hybrid + reranker,q60,keyword,Which OAuth scope governs the issuance of refresh tokens?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1

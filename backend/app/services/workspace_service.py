@@ -49,7 +49,7 @@ class WorkspaceService:
     def __init__(self, embedding_service: EmbeddingService):
         self.embedding_service = embedding_service
         self.chroma_client = embedding_service.chroma_client
-        self.model = genai.GenerativeModel("gemini-1.5-flash")
+        self.model = genai.GenerativeModel(settings.GEMINI_CHAT_MODEL)
 
     def _get_workspace_text_corpus(self, workspace_id: int) -> str:
         """

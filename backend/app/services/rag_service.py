@@ -12,8 +12,7 @@ class RAGService:
     def __init__(self, embedding_service: EmbeddingService):
         self.embedding_service = embedding_service
         self.chroma_client = embedding_service.chroma_client
-        # Use gemini-1.5-flash as the primary fast, citation-aware model
-        self.llm_model = genai.GenerativeModel("gemini-1.5-flash")
+        self.llm_model = genai.GenerativeModel(settings.GEMINI_CHAT_MODEL)
 
     def retrieve_sparse_chunks(
         self, workspace_id: int, query: str, top_k: int = 5
