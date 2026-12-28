@@ -1,4 +1,5 @@
 system,id,style,question,rank,top_result
+BM25 only,q01,paraphrase,What hardware does the highest login assurance level demand?,miss,NIST-SP-800-63A-Enrollment-and-Identity-Proofing.pdf p24
 BM25 only,q02,paraphrase,Does signing in to an online service mean they know who I am in real life?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p4
 BM25 only,q03,paraphrase,"If the volumes get updated at different times, which versions should I combine?",miss,NIST-SP-800-63C-Federation-and-Assertions.docx p1
 BM25 only,q04,keyword,Is identity proofing required at IAL1?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p21
@@ -58,6 +59,7 @@ BM25 only,q57,paraphrase,How can a site check that someone is old enough without
 BM25 only,q58,paraphrase,Can a middleman service that hides identities still work out who the user is?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p4
 BM25 only,q59,keyword,What does a Kerberos ticket contain?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
 BM25 only,q60,keyword,Which OAuth scope governs the issuance of refresh tokens?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
+Dense only,q01,paraphrase,What hardware does the highest login assurance level demand?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p9
 Dense only,q02,paraphrase,Does signing in to an online service mean they know who I am in real life?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
 Dense only,q03,paraphrase,"If the volumes get updated at different times, which versions should I combine?",1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p10
 Dense only,q04,keyword,Is identity proofing required at IAL1?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p13
@@ -117,6 +119,7 @@ Dense only,q57,paraphrase,How can a site check that someone is old enough withou
 Dense only,q58,paraphrase,Can a middleman service that hides identities still work out who the user is?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
 Dense only,q59,keyword,What does a Kerberos ticket contain?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
 Dense only,q60,keyword,Which OAuth scope governs the issuance of refresh tokens?,2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Hybrid (RRF),q01,paraphrase,What hardware does the highest login assurance level demand?,miss,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p9
 Hybrid (RRF),q02,paraphrase,Does signing in to an online service mean they know who I am in real life?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
 Hybrid (RRF),q03,paraphrase,"If the volumes get updated at different times, which versions should I combine?",2,NIST-SP-800-63C-Federation-and-Assertions.docx p1
 Hybrid (RRF),q04,keyword,Is identity proofing required at IAL1?,2,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p26
@@ -176,6 +179,7 @@ Hybrid (RRF),q57,paraphrase,How can a site check that someone is old enough with
 Hybrid (RRF),q58,paraphrase,Can a middleman service that hides identities still work out who the user is?,miss,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
 Hybrid (RRF),q59,keyword,What does a Kerberos ticket contain?,1,NIST-SP-800-63C-Federation-and-Assertions.docx p1
 Hybrid (RRF),q60,keyword,Which OAuth scope governs the issuance of refresh tokens?,2,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p36
+Hybrid + reranker,q01,paraphrase,What hardware does the highest login assurance level demand?,1,NIST-SP-800-63B-Authentication-and-Lifecycle.pdf p7
 Hybrid + reranker,q02,paraphrase,Does signing in to an online service mean they know who I am in real life?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p4
 Hybrid + reranker,q03,paraphrase,"If the volumes get updated at different times, which versions should I combine?",2,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p10
 Hybrid + reranker,q04,keyword,Is identity proofing required at IAL1?,1,NIST-SP-800-63-3-Digital-Identity-Guidelines.pdf p13
