@@ -18,6 +18,8 @@ class Settings(BaseSettings):
 
     # AI API Keys
     GEMINI_API_KEY: str
+    GEMINI_EMBEDDING_MODEL: str = "models/gemini-embedding-001"
+    GEMINI_CHAT_MODEL: str = "gemini-3.5-flash-lite"
 
     # Firebase Configuration
     FIREBASE_PROJECT_ID: str = "readnum-ai"

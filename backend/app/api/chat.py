@@ -6,6 +6,7 @@ from sqlalchemy.orm import Session
 from pydantic import BaseModel
 from typing import Optional, List
 from app.database.connection import get_db
+from app.config import settings
 from app.core.security import get_current_user
 from app.repositories.workspace_repository import WorkspaceRepository
 from app.services.embedding_service import EmbeddingService
@@ -214,7 +215,7 @@ async def recognize_digit(
     """
     import google.generativeai as genai
 
-    model = genai.GenerativeModel("gemini-1.5-flash")
+    model = genai.GenerativeModel(settings.GEMINI_CHAT_MODEL)
 
     try:
         content = await file.read()
